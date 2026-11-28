@@ -1,0 +1,10 @@
+{
+  "command": "node",
+  "args": [
+    "main.mjs"
+  ],
+  "restart_policy": "always",
+  "display_name": "Antigravity Russian (RU) Daemon",
+  "description": "Minimal live Russian UI localization daemon for Antigravity.",
+  "has_web_ui": false
+}

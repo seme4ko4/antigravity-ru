@@ -1,0 +1,68 @@
+# Antigravity Russian (RU)
+
+Минимальный плагин русификации интерфейса **Google Antigravity** (без тем, маскотов и лишних модулей).
+
+Основан на движке локализации `host-i18n` из проекта [Obsidian Prism](https://github.com/RMvdesi/obsidian-prism) (лицензия `GPL-3.0-only`, уведомления сохранены в `LICENSE` и `NOTICE`).
+
+---
+
+## Что переводится
+
+- Основной интерфейс Antigravity (верхнее меню, настройки, кнопки, подсказки, диалоги и разрешения агента) — через словарь [`vendor/host-i18n/ru.json`](vendor/host-i18n/ru.json) (4 804 фразы + шаблоны).
+- Панель Swarm — через [`vendor/host-i18n/swarm-ru.json`](vendor/host-i18n/swarm-ru.json) (201 фраза + шаблоны).
+- Содержимое переписки, код, терминал и пути к файлам не изменяются.
+
+---
+
+## Установка (Windows)
+
+### 1. Скопировать плагин в папку плагинов Antigravity
+
+```powershell
+git clone <URL_ЭТОГО_РЕПОЗИТОРИЯ> "$env:USERPROFILE\.gemini\config\plugins\antigravity-ru"
+```
+
+### 2. Запускать Antigravity с отладочным портом (`--remote-debugging-port=0`)
+
+Создайте ярлык (или измените существующий) на:
+
+```text
+"C:\Users\Галина\AppData\Local\Programs\antigravity\Antigravity.exe" --remote-debugging-port=0
+```
+
+*(Замените путь к `Antigravity.exe` на свой, если имя пользователя отличается: `%LOCALAPPDATA%\Programs\antigravity\Antigravity.exe`.)*
+
+Перед запуском через ярлык полностью закройте Antigravity (включая значок в системном трее).
+
+### 3. Включить плагин в Antigravity
+
+Откройте **Customizations** (или перейдите по ссылке `customization://antigravity-ru`) и убедитесь, что **Antigravity Russian (RU)** включён.
+
+### 4. Запуск фонового демона
+
+- **Если установлен Node.js (22+):** встроенный sidecar Antigravity подхватывает `sidecars/daemon/sidecar.json` автоматически.
+- **Если Node.js не установлен:** можно запускать демон через встроенный рантайм Antigravity:
+
+```powershell
+$env:ELECTRON_RUN_AS_NODE="1"
+& "$env:LOCALAPPDATA\Programs\antigravity\Antigravity.exe" "$env:USERPROFILE\.gemini\config\plugins\antigravity-ru\sidecars\daemon\main.mjs"
+```
+
+---
+
+## Структура
+
+```text
+antigravity-ru/
+├── plugin.json
+├── LICENSE
+├── NOTICE
+├── sidecars/daemon/
+│   ├── sidecar.json
+│   └── main.mjs
+└── vendor/host-i18n/
+    ├── host-i18n-runtime.js
+    ├── swarm-i18n-runtime.js
+    ├── ru.json
+    └── swarm-ru.json
+```

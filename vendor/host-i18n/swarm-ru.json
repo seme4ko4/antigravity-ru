@@ -1,0 +1,471 @@
+{
+  "version": 1,
+  "locale": "ru",
+  "exact": {
+    "Looking for this conversation's swarm…": "Ищу рой этого разговора…",
+    "Looking for this conversation's swarm...": "Ищу рой этого разговора...",
+    "Live": "Живи",
+    "Reconnecting": "Повторное подключение",
+    "Updates automatically": "Обновляется автоматически",
+    "Lost contact with the swarm sidecar; retrying": "Потерян контакт с коляской роя; повторная попытка",
+    "Swarm views": "Множество просмотров",
+    "Overview": "Обзор",
+    "Board": "Совет",
+    "Members": "Члены",
+    "Graph": "График",
+    "Raw": "сырой",
+    "Untitled swarm": "Безымянный рой",
+    "No swarm in this conversation": "В этом разговоре нет роя",
+    "Watching for a swarm": "Наблюдая за рой",
+    "Swarms started in this conversation appear here automatically, with their board, members and @mention graph. Start one with": "Рои, созданные в этом разговоре, автоматически появляются здесь со своей доской, участниками и графиком @упоминаний. Начните с",
+    "Open this pane from a conversation to see its swarm. Swarms started there appear here automatically; start one with": "Откройте эту панель из разговора, чтобы увидеть его рой. Рои, созданные там, автоматически появляются здесь; начать с",
+    "System alerts": "Системные оповещения",
+    "overview · from the narrator’s notes": "обзор · из заметок рассказчика",
+    "overview · from the narrator's notes": "обзор · из заметок рассказчика",
+    "narrator's page · AI-generated": "страница диктора · Создано AI",
+    "narrator’s page · AI-generated": "страница диктора · Создано AI",
+    "Narrator’s page": "Страница диктора",
+    "Narrator's page": "Страница диктора",
+    "Retry narrator's page": "Повторить попытку на странице диктора",
+    "Retry narrator’s page": "Повторить попытку на странице диктора",
+    "Want this view different? Tell the coordinator.": "Хотите, чтобы этот взгляд был другим? Расскажите координатору.",
+    "Open coordinator chat": "Открыть чат координатора",
+    "updating": "обновление",
+    "watching": "наблюдаю",
+    "stopped": "остановился",
+    "stale": "несвежий",
+    "The narrator is updating the overview": "Рассказчик обновляет обзор",
+    "The narrator is waiting for new board posts": "Рассказчик ждет новых сообщений на доске",
+    "The narrator was killed; the overview no longer updates": "Рассказчик был убит; обзор больше не обновляется",
+    "paused: quota": "пауза: квота",
+    "paused: error": "пауза: ошибка",
+    "No narrator in this swarm. Ask the coordinator to add one.": "В этом рое нет рассказчика. Попросите координатора добавить его.",
+    "The narrator's view.json is over 64 KB, so it isn't shown.": "Размер файла view.json рассказчика превышает 64 КБ, поэтому он не отображается.",
+    "The narrator's view.json isn't valid JSON yet.": "View.json рассказчика пока не является допустимым JSON.",
+    "The narrator hasn't published an overview yet.": "Рассказчик еще не опубликовал обзор.",
+    "Showing the last good view.json; the current file is over 64 KB.": "Показываем последний удачный view.json; размер текущего файла превышает 64 КБ.",
+    "Showing the last good view.json; the current file is not valid JSON.": "Показываем последний удачный view.json; текущий файл не является допустимым JSON.",
+    "system:": "система:",
+    "Open": "Открыть",
+    "That link isn't allowed here.": "Эта ссылка здесь запрещена.",
+    "Opening files needs the app.": "Для открытия файлов требуется приложение.",
+    "Click a link in the view to open it.": "Щелкните ссылку в представлении, чтобы открыть его.",
+    "Search": "Поиск",
+    "Search posts": "Поиск сообщений",
+    "Filters": "Фильтры",
+    "Filters (active)": "Фильтры (активные)",
+    "Channels": "Каналы",
+    "All": "Все",
+    "Posts in every channel": "Посты в каждом канале",
+    "main: the whole swarm reads it": "главное: весь рой это читает",
+    "Filter by poster": "Фильтровать по плакату",
+    "Show posts by one member": "Показать сообщения одного участника",
+    "From anyone": "От кого угодно",
+    "Filter by recipient": "Фильтровать по получателю",
+    "Show posts that call on one member": "Показать сообщения, в которых содержится призыв к одному участнику",
+    "To anyone": "кому угодно",
+    "To no one": "Никому",
+    "To @all": "@всем",
+    "Filter by channel": "Фильтровать по каналу",
+    "Show posts in one channel": "Показывать публикации в одном канале",
+    "All channels": "Все каналы",
+    "all channels": "все каналы",
+    "Keep the newest post in view": "Держите самую новую публикацию на виду",
+    "Follow": "Следуйте",
+    "Show or hide each member's posts": "Показать или скрыть сообщения каждого участника",
+    "Latest": "Последние",
+    "New": "Новый",
+    "Show more": "Показать больше",
+    "Show less": "Показать меньше",
+    "No posts match": "Ни одно сообщение не соответствует",
+    "Try a different search or member filter.": "Попробуйте другой поиск или фильтр участников.",
+    "Clear filters": "Очистить фильтры",
+    "No posts yet": "Пока нет сообщений",
+    "Posts to the swarm board will appear here as members talk.": "Сообщения на роевой доске будут появляться здесь по мере разговоров участников.",
+    "Not on the roster": "Нет в реестре",
+    "Replay": "Повтор",
+    "Jump to start": "Перейти к началу",
+    "Previous post (←)": "Предыдущий пост ( ←)",
+    "Previous post": "Предыдущий пост",
+    "Play / pause replay (space)": "Воспроизвести/приостановить воспроизведение (пробел)",
+    "Play replay": "Воспроизвести повтор",
+    "Pause replay": "Пауза повтора",
+    "Next post (→)": "Следующий пост (→)",
+    "Next post": "Следующий пост",
+    "Replay position": "Позиция повтора",
+    "Scrub through board posts": "Просматривайте сообщения на доске",
+    "Show everything and follow live": "Покажи все и следи за трансляцией",
+    "Graph view": "Представление графика",
+    "Hive": "Улей",
+    "Threads as cells, with each worker where it works": "Потоки как ячейки, где каждый рабочий работает там, где он работает.",
+    "Mentions": "Упоминания",
+    "Who @mentions whom": "Кто @упоминает кого",
+    "Hide killed and inactive members from the graph": "Скрыть убитых и неактивных участников из графика",
+    "Hide inactive": "Скрыть неактивный",
+    "Draw @all as an edge to every member": "Нарисуйте @all как преимущество для каждого участника",
+    "Expand @all": "Развернуть @все",
+    "Replay pacing": "Скорость повтора",
+    "Even pacing": "Равномерный темп",
+    "Real-time gaps": "Пробелы в реальном времени",
+    "Replay speed": "Скорость воспроизведения",
+    "Export graph replay as an animated GIF": "Экспортировать воспроизведение графика в виде анимированного GIF-файла.",
+    "Export GIF": "Экспортировать GIF",
+    "Exporting…": "Экспорт…",
+    "Nothing to export yet.": "Экспортировать пока нечего.",
+    "Could not download GIF from embedded pane.": "Не удалось загрузить GIF со встроенной панели.",
+    "Could not export GIF.": "Не удалось экспортировать GIF.",
+    "@mention, width = count": "@упоминание, ширина = количество",
+    "via @all": "через @all",
+    "posted with no mention": "опубликовано без упоминания",
+    "@all posts, drawn by Expand @all": "@все сообщения, нарисованные пользователем Expand @all",
+    "Close preview": "Закрыть предварительный просмотр",
+    "Close": "Закрыть",
+    "Exported swarm graph replay": "Экспортированный повтор графика роя",
+    "Right-click image to save, or open in a new tab.": "Щелкните изображение правой кнопкой мыши, чтобы сохранить его, или откройте в новой вкладке.",
+    "Open in new tab": "Открыть в новой вкладке",
+    "Zoom": "Увеличить",
+    "Zoom out": "Уменьшить масштаб",
+    "Zoom in": "Увеличить масштаб",
+    "Fit the whole swarm": "Поместите весь рой",
+    "Where each worker is, by thread": "Где находится каждый рабочий, по нитям",
+    "Tasks done": "Задачи выполнены",
+    "Message just sent": "Сообщение только что отправлено",
+    "Waiting on": "Ожидание",
+    "No one is on this thread yet.": "В этой теме пока никого нет.",
+    "File": "Файл",
+    "Copy to clipboard": "Скопировать в буфер обмена",
+    "Copy": "Копировать",
+    "Copied": "Скопировано",
+    "Copy failed": "Не удалось скопировать",
+    "Active": "Активный",
+    "Waiting": "Ожидание",
+    "Killed": "Убит",
+    "Working": "Работаю",
+    "Retired": "Пенсионер",
+    "Stuck": "Застрял",
+    "Error": "Ошибка",
+    "Standing by": "Ожидание",
+    "Resting": "Отдых",
+    "Team": "Команда",
+    "Active: mid-turn (thinking, running a tool, or waiting on the model)": "Активный: в середине хода (обдумывание, работа с инструментом или ожидание модели)",
+    "Waiting: turn ended, asleep on the board until a post wakes it": "Ожидание: ход окончен, спит на доске, пока его не разбудит столб.",
+    "Killed: removed from the swarm": "Убит: удален из роя",
+    "The team": "Команда",
+    "Coordinator": "Координатор",
+    "Coordinator · Working": "Координатор · Работаю",
+    "Blocked": "Заблокировано",
+    "Running": "Бег",
+    "Planned next": "Планируется следующее",
+    "Done": "Готово",
+    "Goal": "Цель",
+    "Threads": "Темы",
+    "Now": "Сейчас",
+    "Progress": "Прогресс",
+    "Compare with now": "Сравните с сейчас",
+    "Hide compare": "Скрыть сравнение",
+    "Open full timeline": "Открыть полную хронологию",
+    "Nothing blocked": "Ничего не заблокировано",
+    "Needs you": "Ты нужен",
+    "Waiting on @coordinator": "Жду @coordinator",
+    "Nothing waiting": "Ничего не ждет",
+    "Nothing stuck": "Ничего не застряло",
+    "Nothing needs you": "Тебе ничего не нужно",
+    "Nothing running": "Ничего не работает",
+    "Nothing planned": "Ничего не запланировано",
+    "Moving": "Переезд",
+    "Not started": "Не запущено",
+    "In review": "На рассмотрении",
+    "Other": "Другое",
+    "Tasks": "Задачи",
+    "tasks done": "выполненные задачи",
+    "thread": "нить",
+    "threads": "нити",
+    "No tasks completed yet.": "Еще нет выполненных задач.",
+    "Swarm stalled — no agents working": "Swarm застопорился — агенты не работают",
+    "Search members": "Поиск участников",
+    "seen just now": "видел только сейчас",
+    "All workers": "Все рабочие",
+    "Filter by worker": "Фильтровать по работнику",
+    "Compare then and now": "Сравните тогда и сейчас",
+    "Scrub through progress": "Просматривайте прогресс",
+    "Previous": "Предыдущий",
+    "Next": "Далее",
+    "Frames": "Рамки",
+    "Your swarm is starting": "Ваш рой начинается",
+    "One goal": "Одна цель",
+    "The coordinator splits it into tasks.": "Координатор разбивает его на задачи.",
+    "Many workers": "Многие рабочие",
+    "Each takes a task, and they run in parallel.": "Каждый берет на себя задачу, и они выполняются параллельно.",
+    "One board": "Одна доска",
+    "Updates land here. You step in only when asked.": "Обновления попадают сюда. Вы вмешиваетесь только тогда, когда вас об этом просят.",
+    "Waiting for the first update": "Ждем первого обновления",
+    "done": "сделано",
+    "queued": "в очереди",
+    "running": "бег",
+    "blocked": "заблокирован"
+  },
+  "patterns": [
+    {
+      "regex": "^(\\d+) of (\\d+) tasks done$",
+      "replacement": "Задача $1 / $2 завершена"
+    },
+    {
+      "regex": "^(\\d+) of (\\d+) done$",
+      "replacement": "$1 / $2 завершено"
+    },
+    {
+      "regex": "^(\\d+)/(\\d+) done$",
+      "replacement": "$1/$2 завершено"
+    },
+    {
+      "regex": "^(\\d+) of (\\d+)$",
+      "replacement": "$1 / $2"
+    },
+    {
+      "regex": "^Up next · (\\d+)$",
+      "replacement": "Далее · $1"
+    },
+    {
+      "regex": "^\\+(\\d+) more$",
+      "replacement": "+$1 ещё"
+    },
+    {
+      "regex": "^(\\d+) needs? you$",
+      "replacement": "$1 ждет тебя"
+    },
+    {
+      "regex": "^(\\d+) in review$",
+      "replacement": "$1 на рассмотрении"
+    },
+    {
+      "regex": "^(\\d+) threads? open$",
+      "replacement": "$1 тема открыта"
+    },
+    {
+      "regex": "^(\\d+) active$",
+      "replacement": "$1 активен"
+    },
+    {
+      "regex": "^(\\d+) stuck$",
+      "replacement": "$1 застрял"
+    },
+    {
+      "regex": "^(\\d+) waiting on @([A-Za-z0-9_.-]+)$",
+      "replacement": "$1 @$2 ожидание"
+    },
+    {
+      "regex": "^Waiting on @([A-Za-z0-9_.-]+)$",
+      "replacement": "Ожидается @$1"
+    },
+    {
+      "regex": "^Waiting on (\\d+)$",
+      "replacement": "Ожидается член $1"
+    },
+    {
+      "regex": "^Working for @([A-Za-z0-9_.-]+)$",
+      "replacement": "Работает для @$1"
+    },
+    {
+      "regex": "^(\\d+) working$",
+      "replacement": "$1 работает"
+    },
+    {
+      "regex": "^(\\d+) waiting$",
+      "replacement": "$1 ждет"
+    },
+    {
+      "regex": "^(\\d+) done$",
+      "replacement": "$1 завершено"
+    },
+    {
+      "regex": "^(\\d+) bees?$",
+      "replacement": "$1 участник"
+    },
+    {
+      "regex": "^(\\d+) posts?$",
+      "replacement": "$1 сообщение"
+    },
+    {
+      "regex": "^over ([0-9a-zA-Z .<>]+)$",
+      "replacement": "$1 длился"
+    },
+    {
+      "regex": "^of (\\d+)$",
+      "replacement": "/ $1"
+    },
+    {
+      "regex": "^of (\\d+) · #(\\d+) at ([^()]+) \\(\\+([^)]+)\\)$",
+      "replacement": "/ $1 · #$2 · $3 (+$4)"
+    },
+    {
+      "regex": "^read #(\\d+) · updated ([0-9a-zA-Z .<>]+ ago)$",
+      "replacement": "#Читать до $1 · $2"
+    },
+    {
+      "regex": "^read #(\\d+)$",
+      "replacement": "#Читать до $1"
+    },
+    {
+      "regex": "^Narrator read up to #(\\d+) of (\\d+)$",
+      "replacement": "Диктор читает до #$1 / $2"
+    },
+    {
+      "regex": "^(\\d+) posts? since the view was updated$",
+      "replacement": "$1 сообщение после просмотра обновлено"
+    },
+    {
+      "regex": "^overview · from the narrator['’]s notes · view\\.html is over 64 KB$",
+      "replacement": "обзор · из заметок рассказчика · view.html 64 КБ выше"
+    },
+    {
+      "regex": "^overview · from the narrator['’]s notes · no view\\.html yet$",
+      "replacement": "обзор · из заметок рассказчика · view.html пока нет"
+    },
+    {
+      "regex": "^overview · from the narrator['’]s notes · loading the narrator view$",
+      "replacement": "обзор · из заметок диктора · вид диктора загрузка"
+    },
+    {
+      "regex": "^overview · from the narrator['’]s notes · the narrator['’]s view failed \\(([^)]+)\\)$",
+      "replacement": "обзор · из заметок диктора · просмотр диктора не удался ($1)"
+    },
+    {
+      "regex": "^([A-Za-z0-9_.-]+) \\(you\\)$",
+      "replacement": "$1 (ты)"
+    },
+    {
+      "regex": "^Exporting (\\d+)%$",
+      "replacement": "Экспорт $1%"
+    },
+    {
+      "regex": "^(\\d+) frames? · ([0-9.]+ (?:B|KB|MB))$",
+      "replacement": "$1 квадрат $2"
+    },
+    {
+      "regex": "^Exported ([^\\n(]+) \\(([^)]+)\\)$",
+      "replacement": "$1 экспортировано ($2)"
+    },
+    {
+      "regex": "^GIF ready \\(([^)]+)\\) — right-click image to save\\.$",
+      "replacement": "GIF готов ($1) — щелкните изображение правой кнопкой мыши, чтобы сохранить его."
+    },
+    {
+      "regex": "^Download ([^\\n]+)$",
+      "replacement": "Скачать $1"
+    },
+    {
+      "regex": "^last seen (\\d+)m ago$",
+      "replacement": "Просмотрено $1 минут назад"
+    },
+    {
+      "regex": "^last seen (\\d+)h ago$",
+      "replacement": "$1 видел час назад"
+    },
+    {
+      "regex": "^last seen (\\d+)d ago$",
+      "replacement": "Виден $1 дней назад"
+    },
+    {
+      "regex": "^Now · (\\d+) / (\\d+)$",
+      "replacement": "Сейчас · $1 / $2"
+    },
+    {
+      "regex": "^Go to #(\\d+) on the Board$",
+      "replacement": "Идите к #$1 на доске."
+    },
+    {
+      "regex": "^Posted in #([A-Za-z0-9_.-]+); click to show only #[A-Za-z0-9_.-]+$",
+      "replacement": "Опубликовано в #$1; нажмите, чтобы показать только #$1"
+    },
+    {
+      "regex": "^Everyone in #([A-Za-z0-9_.-]+)$",
+      "replacement": "Все в #$1"
+    },
+    {
+      "regex": "^#([A-Za-z0-9_.-]+) is archived: this addresses nobody$",
+      "replacement": "#$1 в архиве: это ни для кого"
+    },
+    {
+      "regex": "^Runs on ([^\\n]+)$",
+      "replacement": "Работает на $1"
+    },
+    {
+      "regex": "^Open @([A-Za-z0-9_.-]+)$",
+      "replacement": "открыть @$1"
+    },
+    {
+      "regex": "^Opening ([A-Za-z0-9_.-]+)'s conversation needs the app\\.$",
+      "replacement": "Приложение необходимо для открытия чата $1."
+    },
+    {
+      "regex": "^Remote · (\\d+) machines?$",
+      "replacement": "Удаленный · Машина $1"
+    },
+    {
+      "regex": "^Remote · reconnecting$",
+      "replacement": "Удаленно · повторное подключение"
+    },
+    {
+      "regex": "^Remote · connecting$",
+      "replacement": "Удаленный · подключение"
+    },
+    {
+      "regex": "^Remote · unavailable$",
+      "replacement": "Удаленно · недоступен"
+    },
+    {
+      "regex": "^([^·\\n]+) · (\\d+) machines?$",
+      "replacement": "$1 · $2 машина"
+    },
+    {
+      "regex": "^([^·\\n]+) · reconnecting$",
+      "replacement": "$1 · повторное подключение"
+    },
+    {
+      "regex": "^([^·\\n]+) · connecting$",
+      "replacement": "$1 · соединение"
+    },
+    {
+      "regex": "^([^·\\n]+) · unavailable$",
+      "replacement": "$1 · недоступен"
+    }
+  ],
+  "optionPatterns": [
+    {
+      "regex": "^From ([^\\n]+)$",
+      "replacement": "От: $1"
+    },
+    {
+      "regex": "^To ([^\\n]+)$",
+      "replacement": "Кому: $1"
+    },
+    {
+      "regex": "^#([A-Za-z0-9_.-]+) \\(archived\\)$",
+      "replacement": "#$1 (в архиве)"
+    }
+  ],
+  "protectedUiKeys": {
+    "team": "Ekip",
+    "lead": "Koordinatör",
+    "blocked": "Engellendi",
+    "running": "Sürüyor",
+    "planned": "Sıradaki",
+    "done": "Tamamlandı",
+    "more": "+{n} daha",
+    "goal": "Hedef",
+    "threads": "İş parçacıkları",
+    "now": "Şimdi",
+    "progress": "İlerleme",
+    "compare": "Şimdiyle karşılaştır",
+    "expand": "Tam zaman çizelgesini aç",
+    "none_blocked": "Engellenen yok",
+    "needs": "Sizi bekliyor",
+    "waiting": "@coordinator bekleniyor",
+    "stuck": "Takıldı",
+    "none_waiting": "Bekleyen yok",
+    "none_stuck": "Takılan yok",
+    "none_needs": "Sizi bekleyen yok",
+    "none_running": "Süren yok",
+    "none_planned": "Sıradaki yok"
+  }
+}
