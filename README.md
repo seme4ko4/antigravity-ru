@@ -22,23 +22,11 @@
 git clone https://github.com/seme4ko4/antigravity-ru.git "$env:USERPROFILE\.gemini\config\plugins\antigravity-ru"
 ```
 
-### 2. Запускать Antigravity с отладочным портом (`--remote-debugging-port=0`)
-
-Создайте ярлык (или измените существующий) на:
-
-```text
-"C:\Users\Галина\AppData\Local\Programs\antigravity\Antigravity.exe" --remote-debugging-port=0
-```
-
-*(Замените путь к `Antigravity.exe` на свой, если имя пользователя отличается: `%LOCALAPPDATA%\Programs\antigravity\Antigravity.exe`.)*
-
-Перед запуском через ярлык полностью закройте Antigravity (включая значок в системном трее).
-
-### 3. Включить плагин в Antigravity
+### 2. Включить плагин в Antigravity
 
 Откройте **Customizations** (или перейдите по ссылке `customization://antigravity-ru`) и убедитесь, что **Antigravity Russian (RU)** включён.
 
-### 4. Запуск фонового демона
+### 3. Запуск фонового демона
 
 - **Если установлен Node.js (22+):** встроенный sidecar Antigravity подхватывает `sidecars/daemon/sidecar.json` автоматически.
 - **Если Node.js не установлен:** можно запускать демон через встроенный рантайм Antigravity:
