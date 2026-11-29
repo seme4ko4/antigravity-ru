@@ -19,14 +19,14 @@
     module.exports = factory(root);
   } else {
     var api = factory(root);
-    if (root) root.__agPrismSwarmI18nFactory = api;
+    if (root) root.__agRuSwarmI18nFactory = api;
   }
 })(typeof globalThis !== 'undefined' ? globalThis : typeof window !== 'undefined' ? window : this, function (globalRoot) {
   'use strict';
   var hasOwn = Object.prototype.hasOwnProperty;
   var ZH_CHAR_RE = /[\u4e00-\u9fa5]/;
   var SWARM_HOST_RE = /^swarm--swarm_board-\d+$/;
-  var ROOT_ATTR = 'data-ag-prism-swarm-i18n';
+  var ROOT_ATTR = 'data-ag-ru-swarm-i18n';
  var SKIP_SUBTREE_TAGS = { SCRIPT: 1, STYLE: 1, NOSCRIPT: 1, CODE: 1, PRE: 1, CANVAS: 1, IFRAME: 1, VIDEO: 1, AUDIO: 1, TEMPLATE: 1, TEXTAREA: 1, KBD: 1 };
  var SKIP_SUBTREE_IDS = { 'ov-frame': 1, raw: 1, 'raw-meta': 1, 'swarm-title': 1, 'ag-usage-monitor-capsule': 1, 'ag-usage-monitor-portal': 1 };
  var SELECT_WHITELIST_IDS = { 'f-agent': 1, 'f-mention': 1, 'f-channel': 1, 'replay-timing': 1 };
@@ -884,8 +884,8 @@
     doc.documentElement.removeAttribute(ROOT_ATTR);
    } catch (_) {}
     try {
-    if (win.__agPrismSwarmI18n === instance) {
-     delete win.__agPrismSwarmI18n;
+    if (win.__agRuSwarmI18n === instance) {
+     delete win.__agRuSwarmI18n;
   }
    } catch (_) {}
   }
@@ -948,7 +948,7 @@
   }
   try {
    if (status === 'active') {
-    win.__agPrismSwarmI18n = instance;
+    win.__agRuSwarmI18n = instance;
   }
   } catch (_) {}
     return instance;

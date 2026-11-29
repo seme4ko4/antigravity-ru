@@ -66,3 +66,17 @@ antigravity-ru/
     ├── ru.json
     └── swarm-ru.json
 ```
+
+---
+
+## Совместимость и перевод Obsidian Prism
+
+- Движок `antigravity-ru` изолирован в собственном пространстве имён (`__agRuHostI18n`, `__agRuSwarmI18n`), поэтому не сбрасывается при совместной работе с **Obsidian Prism**.
+- В папке [`obsidian-prism-ru/`](obsidian-prism-ru/) лежат:
+  - `files/` — полный русский перевод интерфейса Obsidian Prism (настройки, Sidebar Studio, Thought Translator, обои, подсказчик промптов, таблица моделей, контекстное меню и телеметрия);
+  - `obsidian-prism-config.json` — готовый экспорт настроек Obsidian Prism (без API-ключей);
+  - `apply-ru.ps1` — скрипт применения перевода (и настроек с флагом `-ApplyConfig`) к установленному плагину:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File "$env:USERPROFILE\.gemini\config\plugins\antigravity-ru\obsidian-prism-ru\apply-ru.ps1" -ApplyConfig
+```

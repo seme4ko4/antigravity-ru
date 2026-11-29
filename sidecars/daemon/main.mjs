@@ -42,14 +42,14 @@ function buildMainExpression() {
   return `(() => {
     try {
       if (window.self !== window.top) return { ok: false, status: 'subframe' };
-      const existing = window.__agPrismHostI18n;
+      const existing = window.__agRuHostI18n;
       if (existing && existing.__ruStandalone === true && typeof existing.getStatus === 'function') {
         const st = existing.getStatus();
         if (st && st.status === 'active') return { ok: true, reused: true, ...st };
       }
       try { existing?.destroy?.(); } catch {}
       ${rt};
-      const factory = window.__agPrismHostI18nFactory || globalThis.__agPrismHostI18nFactory;
+      const factory = window.__agRuHostI18nFactory || globalThis.__agRuHostI18nFactory;
       if (!factory || typeof factory.mountHostI18n !== 'function') return { ok: false, status: 'factory-missing' };
       const inst = factory.mountHostI18n({
         root: window,
@@ -71,14 +71,14 @@ function buildSwarmExpression() {
   const dict = fs.readFileSync(path.join(PLUGIN_ROOT, 'vendor', 'host-i18n', 'swarm-ru.json'), 'utf8');
   return `(() => {
     try {
-      const existing = window.__agPrismSwarmI18n;
+      const existing = window.__agRuSwarmI18n;
       if (existing && existing.__ruStandalone === true && typeof existing.getStatus === 'function') {
         const st = existing.getStatus();
         if (st && st.status === 'active') return { ok: true, reused: true, ...st };
       }
       try { existing?.destroy?.(); } catch {}
       ${rt};
-      const factory = window.__agPrismSwarmI18nFactory || globalThis.__agPrismSwarmI18nFactory;
+      const factory = window.__agRuSwarmI18nFactory || globalThis.__agRuSwarmI18nFactory;
       if (!factory || typeof factory.mountSwarmI18n !== 'function') return { ok: false, status: 'factory-missing' };
       const inst = factory.mountSwarmI18n({ root: window, doc: document, dict: ${dict} });
       if (inst && typeof inst === 'object') inst.__ruStandalone = true;

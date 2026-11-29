@@ -12,7 +12,7 @@
     module.exports = factory(root);
   } else {
     var api = factory(root);
-    if (root) root.__agPrismHostI18nFactory = api;
+    if (root) root.__agRuHostI18nFactory = api;
  }
 })(typeof globalThis !== 'undefined' ? globalThis : typeof window !== 'undefined' ? window : this, function (root) {
  'use strict';
@@ -1003,11 +1003,11 @@
  }
  var cachedDefaultReverseModule = null;
  function resolveDefaultReverseModule(winObj) {
- if (winObj && winObj.__agPrismHostI18nReversePatterns) {
- return winObj.__agPrismHostI18nReversePatterns;
+ if (winObj && winObj.__agRuHostI18nReversePatterns) {
+ return winObj.__agRuHostI18nReversePatterns;
  }
- if (root && root.__agPrismHostI18nReversePatterns) {
- return root.__agPrismHostI18nReversePatterns;
+ if (root && root.__agRuHostI18nReversePatterns) {
+ return root.__agRuHostI18nReversePatterns;
  }
  if (cachedDefaultReverseModule) return cachedDefaultReverseModule;
  if (typeof require === 'function') {
@@ -1578,7 +1578,7 @@
  var opts = options || {};
  var win = opts.root || (typeof window !== 'undefined' ? window : typeof globalThis !== 'undefined' ? globalThis : null);
  var doc = opts.doc || (win && win.document) || (typeof document !== 'undefined' ? document : null);
- try { if (win && win.__agPrismHostI18n && typeof win.__agPrismHostI18n.destroy === 'function') win.__agPrismHostI18n.destroy(); } catch (e) {}
+ try { if (win && win.__agRuHostI18n && typeof win.__agRuHostI18n.destroy === 'function') win.__agRuHostI18n.destroy(); } catch (e) {}
  var mode = opts.mode === 'on' || opts.mode === 'off' ? opts.mode : 'auto';
  var locale = opts.locale === 'tr' || opts.locale === 'ru' ? opts.locale : 'zh-CN';
  var initialHtmlLang = doc && doc.documentElement ? getAttr(doc.documentElement, 'lang') : null;
@@ -1637,8 +1637,8 @@
  function canDrainVisibleBlur() { return !isDocHidden() && !isPeriodicPickerOpen() && !isPerformancePerfMode(); }
  function canContinuePendingFlush() { return initialScanDraining && canDrainVisibleBlur(); }
  function isPaused() { return isDocHidden() || pausedByWindowBlur || isWinBlurAttrSet() || isPeriodicPickerOpen(); }
- function setRootStatusAttr(val) { try { if (doc && doc.documentElement && typeof doc.documentElement.setAttribute === 'function') doc.documentElement.setAttribute('data-ag-prism-host-i18n', val); } catch (e) {} }
- function removeRootStatusAttr() { try { if (doc && doc.documentElement && typeof doc.documentElement.removeAttribute === 'function') doc.documentElement.removeAttribute('data-ag-prism-host-i18n'); } catch (e) {} }
+ function setRootStatusAttr(val) { try { if (doc && doc.documentElement && typeof doc.documentElement.setAttribute === 'function') doc.documentElement.setAttribute('data-ag-ru-host-i18n', val); } catch (e) {} }
+ function removeRootStatusAttr() { try { if (doc && doc.documentElement && typeof doc.documentElement.removeAttribute === 'function') doc.documentElement.removeAttribute('data-ag-ru-host-i18n'); } catch (e) {} }
  function activateTier1Suppression() {
  tier1State = {
  hansSwitched: false,
@@ -3459,7 +3459,7 @@ wakeFromHibernation();
  },
  };
  if (win) {
- win.__agPrismHostI18n = instance;
+ win.__agRuHostI18n = instance;
  }
  return instance;
  }
