@@ -19,7 +19,7 @@
 ### 1. Скопировать плагин в папку плагинов Antigravity
 
 ```powershell
-git clone <URL_ЭТОГО_РЕПОЗИТОРИЯ> "$env:USERPROFILE\.gemini\config\plugins\antigravity-ru"
+git clone https://github.com/seme4ko4/antigravity-ru.git "$env:USERPROFILE\.gemini\config\plugins\antigravity-ru"
 ```
 
 ### 2. Запускать Antigravity с отладочным портом (`--remote-debugging-port=0`)
